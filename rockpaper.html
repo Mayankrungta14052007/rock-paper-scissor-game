@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>rock-paper-scissor</title>
+</head>
+<body>
+  <script >
+
+    function computer_move(
+){
+const randnumber=Math.random()
+    let computerinput = '';
+    let result='';
+    if(randnumber>=0 && randnumber*10 <=3){
+      computerinput='rock';
+    }
+    else if(randnumber*10>3 && randnumber*10<=6){
+    computerinput='paper';
+    }
+    else{
+      computerinput='scissor';
+    }
+    return {
+      randnumber,computerinput,result
+    };
+}
+  let required_value=computer_move();
+  </script>
+  <button onclick="
+    computer_move();
+    //alert(`computerchoice is ${randnumber} ${computerinput}`);
+    
+    if(required_value.computerinput==='rock'){
+       required_value.result='tie';
+    }
+    else if(required_value.computerinput==='paper')
+  {
+     required_value.result='You lose';
+  }
+  else{
+     required_value.result= 'You win'
+  }
+    alert(`the match is ${required_value.result}`);
+    "> rock </button>
+      <button onclick="
+     computer_move();
+    //alert(`computerchoice is ${randnumber1} ${computerinput1}`);
+    
+    if(required_value.computerinput==='rock'){
+       required_value.result='You win';
+    }
+    else if(required_value.computerinput==='paper')
+  {
+     required_value.result='tie';
+  }
+  else{
+     required_value.result= 'You lose'
+  }
+    alert(`the match is ${required_value.result}`);
+    "> paper </button>
+  <button onclick="
+     computer_move();
+    //alert(`computerchoice is ${randnumber2} ${computerinput2}`);
+    
+    if(required_value.computerinput==='rock'){
+       required_value.result='You lose';
+    }
+    else if(required_value.computerinput==='paper')
+  {
+     required_value.result='You win';
+  }
+  else{
+     required_value.result= 'tie'
+  }
+    alert(`computer chose :${required_value.computerinput} ${required_value.result}`);
+    "> scissor </button>
+
+</body>
+</html>
